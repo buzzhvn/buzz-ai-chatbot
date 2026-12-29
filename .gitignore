@@ -1,0 +1,14 @@
+# Backups & secrets
+*.bak
+*.key
+.env
+.env.*
+secrets.*
+config.local.*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
